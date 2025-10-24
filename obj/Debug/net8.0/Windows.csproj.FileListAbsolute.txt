@@ -1,0 +1,14 @@
+C:\Users\daxndo\source\repos\Windows\obj\Debug\net8.0\Windows.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\daxndo\source\repos\Windows\obj\Debug\net8.0\Windows.AssemblyInfoInputs.cache
+C:\Users\daxndo\source\repos\Windows\obj\Debug\net8.0\Windows.AssemblyInfo.cs
+C:\Users\daxndo\source\repos\Windows\obj\Debug\net8.0\Windows.csproj.CoreCompileInputs.cache
+C:\Users\daxndo\source\repos\Windows\bin\Debug\net8.0\Windows.exe
+C:\Users\daxndo\source\repos\Windows\bin\Debug\net8.0\Windows.deps.json
+C:\Users\daxndo\source\repos\Windows\bin\Debug\net8.0\Windows.runtimeconfig.json
+C:\Users\daxndo\source\repos\Windows\bin\Debug\net8.0\Windows.dll
+C:\Users\daxndo\source\repos\Windows\bin\Debug\net8.0\Windows.pdb
+C:\Users\daxndo\source\repos\Windows\obj\Debug\net8.0\Windows.dll
+C:\Users\daxndo\source\repos\Windows\obj\Debug\net8.0\refint\Windows.dll
+C:\Users\daxndo\source\repos\Windows\obj\Debug\net8.0\Windows.pdb
+C:\Users\daxndo\source\repos\Windows\obj\Debug\net8.0\Windows.genruntimeconfig.cache
+C:\Users\daxndo\source\repos\Windows\obj\Debug\net8.0\ref\Windows.dll
