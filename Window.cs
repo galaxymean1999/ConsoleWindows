@@ -35,14 +35,14 @@ public class Window {
 	const char cornerRUS = '╗';
 	const char cornerRDS = '╝';
 
-	public void DrawWindowTitle() {
+	private void DrawWindowTitle() {
 		int titleX = x + 1;
 		int titleY = y;
 
 		Program.game.DrawString(titleX, titleY, windowTitle);
 	}
 
-	public void DrawWindowBorder() {
+	private void DrawWindowBorder() {
 		int top = y;
 		int left = x;
 		int right = x + windowWidth;
@@ -94,8 +94,14 @@ public class Window {
 				Program.game.SetPixel(j, i, '*');
 			}
 		}*/
-
+		
 		DrawWindowBorder();
 		DrawWindowTitle();
+		
+		ClearWindow();
+	}
+
+	private void ClearWindow() {
+		Program.game.DrawRect(x + 1, y + 1, windowWidth - 1, windowHeight - 1, ' ');
 	}
 }

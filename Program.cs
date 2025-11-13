@@ -21,9 +21,12 @@ class Program : ConsoleGameEngine {
 		base.Draw();
 		ClearScreenBuffer();
 
-		foreach (Window win in windows) {
-			win.ShowWindow();
+		for (int i = 0; i < windows.Count(); i++) {
+			if (i != selectedWindow) {
+				windows[i].ShowWindow();
+			}
 		}
+		windows[selectedWindow].ShowWindow();
 
 		SwapBuffers();
 	}
@@ -53,13 +56,31 @@ class Program : ConsoleGameEngine {
 
 	public override void KeyInput() {
 		base.KeyInput();
-
-		if (Console.KeyAvailable) {
-			switch (Console.ReadKey().Key) {
-				case ConsoleKey.Escape:
-					game.running = false;
+		
+		switch (Console.ReadKey(true).Key) {
+			case ConsoleKey.Escape:
+				game.running = false;
 				break;
-			}
+
+			case ConsoleKey.Tab:
+				selectedWindow++;
+				if (selectedWindow > windows.Count() - 1) {
+					selectedWindow = 0;
+				}
+				break;
+
+			case ConsoleKey.UpArrow:
+				windows[selectedWindow].y--;
+				break;
+			case ConsoleKey.DownArrow:
+				windows[selectedWindow].y++;
+				break;
+			case ConsoleKey.LeftArrow:
+				windows[selectedWindow].x--;
+				break;
+			case ConsoleKey.RightArrow:
+				windows[selectedWindow].x++;
+				break;
 		}
 	}
 }

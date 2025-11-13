@@ -68,7 +68,9 @@ class ConsoleGameEngine {
 
 	private void CallKeyInput() {
 		while (running) {
-			KeyInput();
+			if (Console.KeyAvailable) {
+				KeyInput();
+			}
 		}
 	}
 
